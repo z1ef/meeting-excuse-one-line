@@ -1,6 +1,6 @@
 import os
 
-LINE = "I set three alarms, dreamed I was in the meeting, and woke up when dream-you asked for my update."
+LINE = "Sorry — I declined my own meeting invite, then spent the hour rehearsing my update to an empty chair."
 
 
 def main():
