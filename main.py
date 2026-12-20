@@ -9,8 +9,8 @@ output directory beyond creating it when needed.
 import os
 
 
-# The contest entry: one English sentence, 101 characters.
-LINE = "Sorry — I declined my own meeting invite, then spent the hour rehearsing my update to an empty chair."
+# The contest entry: one English sentence, 125 characters.
+LINE = "I dreamed I was in the meeting, got three action items, and woke mid-sentence answering dream-you's question about my update."
 
 
 def build_entry_text():
